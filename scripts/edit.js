@@ -36,7 +36,7 @@ async function updateSong() {
                document.querySelector("#genre").value.split(",") : []
     };
 
-    const response = await fetch("http://localhost:3000/api/songs/" + songID, {
+    const response = await fetch("https://module6-backend-0y6d.onrender.com/api/songs" + songID, {
         method: "PUT",
         headers: {
             
