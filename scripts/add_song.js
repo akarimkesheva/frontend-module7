@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 
 async function addSong() {
-    /
+    
     const song = {
         title: document.querySelector("#title").value,
         artist: document.querySelector("#artist").value,
@@ -13,7 +13,7 @@ async function addSong() {
         genre: document.querySelector("#genre").value ? document.querySelector("#genre").value.split(",") : []
     };
 
-    const response = await fetch("https://module6-backend-0y6d.onrender.com/api/songs", {
+    const response = await fetch("https://backend-module7.onrender.com/api/songs", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
